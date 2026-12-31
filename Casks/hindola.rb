@@ -1,6 +1,6 @@
 cask "hindola" do
   version "1.1.0"
-  sha256 "a2b1d4ca0f8d384045eabc6622d1da077da2e3d38c00bf3cc0228e591bfb7865"
+  sha256 "4f95874d422a1c3bec2c5a704de53c2a19d19b20f2d0d905b0448dc9cc33b662"
 
   url "https://hindola.app/download/Hindola-#{version}.dmg"
   name "Hindola"
