@@ -7,7 +7,7 @@ cask "hindola" do
   desc "Scrolling window manager for macOS with saved Projects and loop-around strip"
   homepage "https://hindola.app/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Hindola.app"
 
